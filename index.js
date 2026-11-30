@@ -289,6 +289,10 @@ NEWS ORDER:
 - Do not use numbered lists.
 - Leave a blank line between stories.
 - End with one short positive morning message.
+- After the closing message, add exactly five relevant hashtags.
+- Include relevant news source hashtags such as #BBCNews and #ChannelsTelevision when those sources appear in the supplied stories.
+- Use the remaining hashtags for the main news topics.
+- Put all five hashtags on the final line.
 
 Use this exact structure:
 
@@ -384,6 +388,10 @@ IMPORTANT:
 - Do not use numbered lists.
 - Leave a blank line between stories.
 - End with one short positive evening message.
+- After the closing message, add exactly five relevant hashtags.
+- Include relevant news source hashtags such as #BBCNews and #ChannelsTelevision when those sources appear in the supplied stories.
+- Use the remaining hashtags for the main news topics.
+- Put all five hashtags on the final line.
 
 Use this exact structure:
 
