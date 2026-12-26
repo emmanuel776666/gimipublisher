@@ -115,10 +115,10 @@ const feeds = {
 // ================================
 
 const newsImages = [
-  "https://i.ibb.co/NgbDnHkR/Whats-App-Image-2026-10-29-at-6-34-02-AM-2.webp",
+  "https://i.ibb.co/cSvsw4x3/Football-News-Stadium-Stars-Collage.png",
+  "https://i.ibb.co/VWLRFjpm/image-6e978efb.jpg",
   "https://i.ibb.co/8ghD286d/image-89f074ae.jpg",
-  "https://i.ibb.co/GfqsDGJ1/Breaking-News-Globe-Broadcast.webp",
-  "https://i.ibb.co/TqrBd0yT/Whats-App-Image-2026-10-29-at-6-34-02-AM.webp"
+  "https://i.ibb.co/GfqsDGJ1/Breaking-News-Globe-Broadcast.webp"
 ];
 
 function getRandomImage() {
@@ -240,6 +240,7 @@ async function collectNews(targetDate, beforeHour = null) {
 // CREATE MORNING POST
 // ================================
 
+
 async function createMorningPost(news) {
   console.log("Creating morning post with Gemini...");
 
@@ -257,56 +258,52 @@ Create a Facebook morning news briefing about important events that happened yes
 
 IMPORTANT:
 
-- Start immediately with the first Nigeria news story.
+- Start immediately with the first Football news story.
 - Do NOT write an introduction.
-- Do NOT write a greeting.
-- Do NOT add a general headline before the news.
-- Do NOT write "NIGERIA NEWS" before the first Nigeria story.
-- The first line must contain actual news information.
+- Do NOT write a greeting before the news.
+- Do NOT add a general headline.
+- Do NOT write "FOOTBALL" before the first Football story.
+- The first line must contain actual Football news.
 - Write each story as a clear, engaging news paragraph.
-- After the two Nigeria stories, introduce the next categories with their headings.
 - Only use information contained in the supplied news.
-- Do not invent facts.
-- Do not add stories that are not supplied.
+- Do not invent facts or add stories that are not supplied.
 - Select the most important stories.
 - Mention the source name when possible.
 - Keep the language simple and natural.
 - No Markdown.
-- No URLs.
-- No website addresses.
-- No hashtags.
+- No URLs or website addresses.
 - Maximum 450 words.
+- Do not use numbered lists.
+- Leave a blank line between stories.
 
 NEWS ORDER:
 
-1. Two important Nigeria stories, without a category heading.
+1. Two important Football stories without a category heading.
 2. Two World stories under 🌍 WORLD NEWS.
-3. Two Football stories under ⚽ FOOTBALL.
+3. Two Nigeria stories under 🇳🇬 NIGERIA NEWS.
 4. Two Technology stories under 💻 TECHNOLOGY.
 5. Two Economy/Business stories under 💰 ECONOMY.
 
 - If a category contains fewer than 2 suitable stories, do not invent stories. Briefly state that fewer verified updates were available for that category.
-- Do not use numbered lists.
-- Leave a blank line between stories.
 - End with one short positive morning message.
 - After the closing message, add exactly five relevant hashtags.
-- Include relevant news source hashtags such as #BBCNews and #ChannelsTelevision when those sources appear in the supplied stories.
-- Use the remaining hashtags for the main news topics.
-- Put all five hashtags on the final line.
+- Include source hashtags such as #BBCNews and #ChannelsTelevision when those sources appear in the supplied stories.
+- Use the remaining hashtags for relevant news topics.
+- Put all five hashtags together on the final line.
 
-Use this exact structure:
+Use exactly this structure:
 
-[Start directly with the first Nigeria news story]
+[Start directly with the first Football news story]
 
-[Second Nigeria news story]
+[Second Football news story]
 
 🌍 WORLD NEWS:
 
-[Two World news stories]
+[Two World stories]
 
-⚽ FOOTBALL:
+🇳🇬 NIGERIA NEWS:
 
-[Two Football stories]
+[Two Nigeria stories]
 
 💻 TECHNOLOGY:
 
@@ -317,6 +314,8 @@ Use this exact structure:
 [Two Economy/Business stories]
 
 [Short positive morning closing message]
+
+[Five relevant hashtags]
 
 NEWS DATA:
 
@@ -346,6 +345,7 @@ ${JSON.stringify(news.economy, null, 2)}
 // CREATE EVENING POST
 // ================================
 
+
 async function createEveningPost(news) {
   console.log("Creating evening news post with Gemini...");
 
@@ -360,14 +360,13 @@ Create a concise Facebook and WhatsApp evening news briefing covering events pub
 
 IMPORTANT:
 
-- Start immediately with the first World news story.
+- Start immediately with the first Football news story.
 - Do NOT write an introduction.
-- Do NOT write a greeting.
-- Do NOT add a general headline before the news.
-- Do NOT write "WORLD NEWS" before the first World story.
-- The first line must contain actual news information.
+- Do NOT write a greeting before the news.
+- Do NOT add a general headline.
+- Do NOT write "FOOTBALL" before the first Football story.
+- The first line must contain actual Football news.
 - Write each story as a clear, engaging news paragraph.
-- After the two World stories, introduce the remaining categories with their headings.
 - Only use information contained in the supplied news.
 - Do not invent facts or add stories that are not supplied.
 - Do not include articles published on previous dates.
@@ -377,31 +376,34 @@ IMPORTANT:
 - Use simple, natural English.
 - No Markdown.
 - No URLs or website addresses.
-- No hashtags.
 - Maximum 450 words.
-- Give 2 World stories.
-- Give 2 Football stories.
-- Give 2 Nigeria stories.
-- Give 2 Technology stories.
-- Give 2 Economy/Business stories.
-- If a category contains fewer than 2 suitable stories, do not invent stories. Briefly state that fewer verified updates were available for that category.
 - Do not use numbered lists.
 - Leave a blank line between stories.
+
+NEWS ORDER:
+
+1. Two important Football stories without a category heading.
+2. Two World stories under 🌍 WORLD NEWS.
+3. Two Nigeria stories under 🇳🇬 NIGERIA NEWS.
+4. Two Technology stories under 💻 TECHNOLOGY.
+5. Two Economy/Business stories under 💰 ECONOMY.
+
+- If a category contains fewer than 2 suitable stories, do not invent stories. Briefly state that fewer verified updates were available for that category.
 - End with one short positive evening message.
 - After the closing message, add exactly five relevant hashtags.
-- Include relevant news source hashtags such as #BBCNews and #ChannelsTelevision when those sources appear in the supplied stories.
-- Use the remaining hashtags for the main news topics.
-- Put all five hashtags on the final line.
+- Include source hashtags such as #BBCNews and #ChannelsTelevision when those sources appear in the supplied stories.
+- Use the remaining hashtags for relevant news topics.
+- Put all five hashtags together on the final line.
 
-Use this exact structure:
+Use exactly this structure:
 
-[Start directly with the first World news story]
+[Start directly with the first Football news story]
 
-[Second World news story]
+[Second Football news story]
 
-⚽ FOOTBALL:
+🌍 WORLD NEWS:
 
-[Two Football stories]
+[Two World stories]
 
 🇳🇬 NIGERIA NEWS:
 
@@ -416,6 +418,8 @@ Use this exact structure:
 [Two Economy/Business stories]
 
 [Short positive evening closing message]
+
+[Five relevant hashtags]
 
 NEWS DATA:
 
@@ -437,6 +441,7 @@ ${JSON.stringify(news.economy, null, 2)}
 
   return generateWithGemini(prompt);
 }
+
 
 
 
