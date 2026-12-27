@@ -268,7 +268,13 @@ IMPORTANT:
 - Only use information contained in the supplied news.
 - Do not invent facts or add stories that are not supplied.
 - Select the most important stories.
-- Mention the source name when possible.
+- Never mention the source in either Football story.
+- Across the entire briefing, mention a source in only TWO stories maximum.
+- Choose the two most suitable stories from World, Nigeria, Technology and Economy.
+- When mentioning a source, put it naturally at the END of the story.
+- Use wording such as "BBC reported" or "Channels Television reported".
+- Do not start any story with "According to BBC" or "BBC reports".
+- Do not force source mentions into stories where they are unnecessary.
 - Keep the language simple and natural.
 - No Markdown.
 - No URLs or website addresses.
@@ -372,7 +378,13 @@ IMPORTANT:
 - Do not include articles published on previous dates.
 - Do not include articles published at or after 5:00 PM Nigeria time.
 - Select the most important available stories.
-- Mention the source name when possible.
+- Never mention the source in either Football story.
+- Across the entire briefing, mention a source in only TWO stories maximum.
+- Choose the two most suitable stories from World, Nigeria, Technology and Economy.
+- When mentioning a source, put it naturally at the END of the story.
+- Use wording such as "BBC reported" or "Channels Television reported".
+- Do not start any story with "According to BBC" or "BBC reports".
+- Do not force source mentions into stories where they are unnecessary.
 - Use simple, natural English.
 - No Markdown.
 - No URLs or website addresses.
